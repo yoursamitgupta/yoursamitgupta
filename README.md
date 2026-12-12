@@ -5,7 +5,7 @@
   ### 🚀 Building high-leverage tools at the intersection of AI & Software Engineering
 
   [![GitHub followers](https://img.shields.io/github/followers/yoursamitgupta?label=Follow&style=social)](https://github.com/yoursamitgupta)
-  [![Repositories](https://img.shields.io/badge/Open%20Source%20Repos-6%2B-blue?style=flat&logo=github)](https://github.com/yoursamitgupta?tab=repositories)
+  [![Repositories](https://img.shields.io/badge/Open%20Source%20Repos-10%2B-blue?style=flat&logo=github)](https://github.com/yoursamitgupta?tab=repositories)
   [![License](https://img.shields.io/badge/License-MIT-brightgreen)](https://github.com/yoursamitgupta)
 
 </div>
@@ -33,6 +33,10 @@ I am an engineer focused on eliminating friction in the modern software lifecycl
 | **[📋 PromptSpec](https://github.com/yoursamitgupta/promptspec)** | Zero-dependency declarative prompt contract and regression testing framework for CI/CD pipelines. Verify JSON schemas, token limits, latency, and regex assertions. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/promptspec?style=social)](https://github.com/yoursamitgupta/promptspec) <br/> `Evals` • `CI/CD Ready` |
 | **[🗺️ git-narrate](https://github.com/yoursamitgupta/git-narrate)** | Git extension that converts staged diffs into architectural summaries, component interaction maps, and visual Mermaid diagrams for GitHub Pull Requests. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/git-narrate?style=social)](https://github.com/yoursamitgupta/git-narrate) <br/> `Git CLI` • `Mermaid Diagrams` |
 | **[📊 TokenMeter](https://github.com/yoursamitgupta/tokenmeter)** | Local multi-provider LLM token and cost monitoring HUD for developers. Tracks spend, velocity, and daily budget limits across OpenAI, Anthropic, Gemini, Groq, and Ollama. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/tokenmeter?style=social)](https://github.com/yoursamitgupta/tokenmeter) <br/> `Privacy First` • `Cost HUD` |
+| **[🔐 @sys1/mcp-shield](https://github.com/yoursamitgupta/mcp-shield)** | Sub-35ms local System-1 MCP tool-call security and indirect prompt-injection firewall. Evaluates JSON-RPC payloads via calibrated scoring and deterministic taint rules. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/mcp-shield?style=social)](https://github.com/yoursamitgupta/mcp-shield) <br/> `MCP Security` • `System-1 AI` |
+| **[🚦 flake-gate](https://github.com/yoursamitgupta/flake-gate)** | Sub-100ms CI/CD flaky test vs. real regression classifier. Fuses stack traces, git diff proximity, and 30-day volatility to auto-retry flakes or block regressions. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/flake-gate?style=social)](https://github.com/yoursamitgupta/flake-gate) <br/> `CI/CD Gate` • `JUnit XML` |
+| **[🩺 dom-heal-sys1](https://github.com/yoursamitgupta/dom-heal-sys1)** | Sub-80ms local System-1 self-healing DOM selector and intent matcher for Playwright/E2E pipelines. Recovers mutated CSS selectors without slow Vision-LLM calls. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/dom-heal-sys1?style=social)](https://github.com/yoursamitgupta/dom-heal-sys1) <br/> `Playwright` • `Self-Healing` |
+| **[💳 fin-sys1-edge](https://github.com/yoursamitgupta/fin-sys1-edge)** | Sub-20ms offline System-1 financial SMS, receipt parser, PII masker, and optimal card-reward router. Strips sensitive PII locally with zero cloud calls. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/fin-sys1-edge?style=social)](https://github.com/yoursamitgupta/fin-sys1-edge) <br/> `Edge AI` • `Zero Cloud` |
 
 ---
 
