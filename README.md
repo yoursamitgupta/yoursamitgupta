@@ -1,12 +1,13 @@
 <div align="center">
 
-  # Hi there, I'm Amit Gupta 👋
-  
-  ### 🚀 Building high-leverage tools at the intersection of AI & Software Engineering
+  # Hi there, I'm Amit Kumar Gupta 👋
+
+  ### Principal Quality & AI Systems Architect · Building Reliable Systems & Local-First AI Tooling
 
   [![GitHub followers](https://img.shields.io/github/followers/yoursamitgupta?label=Follow&style=social)](https://github.com/yoursamitgupta)
-  [![Repositories](https://img.shields.io/badge/Open%20Source%20Repos-10%2B-blue?style=flat&logo=github)](https://github.com/yoursamitgupta?tab=repositories)
-  [![License](https://img.shields.io/badge/License-MIT-brightgreen)](https://github.com/yoursamitgupta)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-yoursamitgupta.github.io-6366f1?style=flat)](https://yoursamitgupta.github.io/)
+  [![Repositories](https://img.shields.io/badge/Open%20Source%20Repos-13%2B-blue?style=flat&logo=github)](https://github.com/yoursamitgupta?tab=repositories)
+  [![License](https://img.shields.io/badge/License-Apache--2.0%20%2F%20MIT-brightgreen)](https://github.com/yoursamitgupta)
 
 </div>
 
@@ -14,44 +15,37 @@
 
 ### 👨‍💻 About Me
 
-I am an engineer focused on eliminating friction in the modern software lifecycle. My mission is to build practical, privacy-first developer tools and AI systems that solve real-world bottlenecks—from **reducing token waste in conversational LLMs** to **streamlining developer workflows and agent tooling**.
+I am a Principal Quality & AI Systems Architect with **12+ years of experience** across startups, midsize firms, and global enterprises (**o9 Solutions, Lifesight, JFrog, Zapr Media Labs, Rakuten India, Appistoki**). I have led **10–25+ engineer quality organizations**, shipped 0-to-1 consumer products (*Dekho*, *Jeeto Rewards*), and build open-source developer tools focused on deterministic AI guardrails, automated evals, and CI/CD reliability.
 
-- 🔭 **Current Focus:** AI developer tooling, Prompt Engineering optimization, and Agentic workflows.
-- 💡 **Philosophy:** 100% local-first, zero telemetry, high efficiency.
-- 🛠️ **Core Specialties:** Web Extensions (Manifest V3), LLM Integration (Gemini, Claude, GPT, DeepSeek), JavaScript/TypeScript, Python.
-- 💬 **Ask me about:** AI ergonomics, token optimization, prompt drift, and building open-source developer tooling.
+- 🔭 **Current Focus:** Deterministic AI guardrails, MCP security, Robot Framework / CI eval gates, and local-first LLM routing.
+- 💡 **Philosophy:** Deterministic rules before generative calls; 100% local-first, zero hidden telemetry.
+- 🛠️ **Core Stack:** Python, TypeScript, Playwright, Robot Framework, Appium, Docker, Kubernetes, MCP, Ollama.
+- 🌐 **Portfolio & Interactive Field Notes:** [yoursamitgupta.github.io](https://yoursamitgupta.github.io/)
 
 ---
 
-### 🌟 Featured Open-Source Suite
+### 🌟 Flagship Open-Source Tools
 
-| Project | Description | Badges & Links |
+| Project | Description | License & Links |
 | :--- | :--- | :--- |
-| **[🔥 PromptForge](https://github.com/yoursamitgupta/promptforge)** | The Open-Source Prompt Engineering Layer for Claude, Copilot, ChatGPT & Gemini. Transforms casual thoughts into high-leverage super-prompts directly in chatboxes. Cuts conversational drift by up to 83%. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/promptforge?style=social)](https://github.com/yoursamitgupta/promptforge) <br/> `Manifest V3` • `100% Local` |
-| **[⚡ ContextSlim](https://github.com/yoursamitgupta/context-slim)** | Semantic AST context minifier for AI coding agents (Cursor, Claude Code, Aider). Strips function bodies while keeping types and docstrings intact, cutting context token bloat by 80%+. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/context-slim?style=social)](https://github.com/yoursamitgupta/context-slim) <br/> `Zero Dependencies` • `AST Parser` |
-| **[🛡️ ToolGuard](https://github.com/yoursamitgupta/toolguard)** | Static analysis linter for Model Context Protocol (MCP) and AI function calling schemas. Prevents argument hallucinations, vague descriptions, and prompt injection risks before deployment. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/toolguard?style=social)](https://github.com/yoursamitgupta/toolguard) <br/> `MCP Spec` • `Linter` |
-| **[📋 PromptSpec](https://github.com/yoursamitgupta/promptspec)** | Zero-dependency declarative prompt contract and regression testing framework for CI/CD pipelines. Verify JSON schemas, token limits, latency, and regex assertions. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/promptspec?style=social)](https://github.com/yoursamitgupta/promptspec) <br/> `Evals` • `CI/CD Ready` |
-| **[🗺️ GitStory](https://github.com/yoursamitgupta/gitstory)** | Git extension that converts staged diffs into architectural summaries, component interaction maps, and visual Mermaid diagrams for GitHub Pull Requests. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/gitstory?style=social)](https://github.com/yoursamitgupta/gitstory) <br/> `Git CLI` • `Mermaid Diagrams` |
-| **[📊 TokenMeter](https://github.com/yoursamitgupta/tokenmeter)** | Local multi-provider LLM token and cost monitoring HUD for developers. Tracks spend, velocity, and daily budget limits across OpenAI, Anthropic, Gemini, Groq, and Ollama. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/tokenmeter?style=social)](https://github.com/yoursamitgupta/tokenmeter) <br/> `Privacy First` • `Cost HUD` |
-| **[🔐 MCPShield](https://github.com/yoursamitgupta/mcp-shield)** | Sub-35ms local MCP tool-call security and indirect prompt-injection firewall. Evaluates JSON-RPC payloads via calibrated scoring and deterministic taint rules. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/mcp-shield?style=social)](https://github.com/yoursamitgupta/mcp-shield) <br/> `MCP Security` • `System-1 AI` |
-| **[🚦 FlakeGate](https://github.com/yoursamitgupta/flake-gate)** | Sub-100ms CI/CD flaky test vs. real regression classifier. Fuses stack traces, git diff proximity, and 30-day volatility to auto-retry flakes or block regressions. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/flake-gate?style=social)](https://github.com/yoursamitgupta/flake-gate) <br/> `CI/CD Gate` • `JUnit XML` |
-| **[🩺 DomHeal](https://github.com/yoursamitgupta/domheal)** | Sub-80ms local self-healing DOM selector and intent matcher for Playwright/E2E pipelines. Recovers mutated CSS selectors without slow Vision-LLM calls. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/domheal?style=social)](https://github.com/yoursamitgupta/domheal) <br/> `Playwright` • `Self-Healing` |
-| **[💳 FinEdge](https://github.com/yoursamitgupta/finedge)** | Sub-20ms offline financial SMS, receipt parser, PII masker, and optimal card-reward router. Strips sensitive PII locally with zero cloud calls. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/finedge?style=social)](https://github.com/yoursamitgupta/finedge) <br/> `Edge AI` • `Zero Cloud` |
+| **[🔐 MCPShield (`mcp-guard`)](https://github.com/yoursamitgupta/mcp-shield)** | Local stdio/SSE JSON-RPC proxy intercepting MCP tool calls in `<50ms` with YAML/JSON rules, PII redaction, and JSONL audit logs. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/mcp-shield?style=social)](https://github.com/yoursamitgupta/mcp-shield) <br/> `Apache-2.0` • `Zero-Egress` |
+| **[🤖 robotframework-aiguard](https://github.com/yoursamitgupta/robotframework-aiguard)** | Robot Framework keyword library for deterministic JSON schema contracts, PII redaction, policy checks, and semantic equivalence with local Ollama fallback. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/robotframework-aiguard?style=social)](https://github.com/yoursamitgupta/robotframework-aiguard) <br/> `Apache-2.0` • `PyPI Ready` |
+| **[⚖️ ai-eval-gate](https://github.com/yoursamitgupta/ai-eval-gate)** | Standalone GitHub Action (`action.yml`) & Python CLI running golden-dataset regression checks (schema, policy, p95 latency) on Pull Requests. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/ai-eval-gate?style=social)](https://github.com/yoursamitgupta/ai-eval-gate) <br/> `MIT` • `GitHub Action` |
+| **[🧭 llm-smart-route](https://github.com/yoursamitgupta/llm-smart-route)** | OpenAI-compatible HTTP proxy (FastAPI + SQLite + Docker) with semantic/exact caching and complexity routing between local Ollama and frontier APIs. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/llm-smart-route?style=social)](https://github.com/yoursamitgupta/llm-smart-route) <br/> `Apache-2.0` • `Docker` |
 
----
+### 🧰 Additional Open-Source Utilities
 
-### 🛠️ Tech Stack & Tooling
-
-<div align="center">
-
-| Domain | Technologies & Frameworks |
-| :--- | :--- |
-| **AI & LLM Architecture** | Prompt Optimization, RAG, Claude API, OpenAI API, Gemini API, Groq, DeepSeek, Ollama |
-| **Client & Extension Engineering** | JavaScript (ES6+), TypeScript, Chrome Extensions (Manifest V3), HTML5/CSS3 |
-| **Backend & Scripting** | Node.js, Python, REST APIs, AST Tooling |
-| **DevOps & Standards** | Git, GitHub Actions (CI/CD), Semantic Versioning, Open Source Governance |
-
-</div>
+| Project | Focus | License |
+| :--- | :--- | :--- |
+| **[⚡ ContextSlim](https://github.com/yoursamitgupta/context-slim)** | Zero-dep JS/Python AST context minifier preserving types & docstrings | `Apache-2.0` |
+| **[🩺 DomHeal](https://github.com/yoursamitgupta/domheal)** | Local structural DOM selector recovery for Playwright E2E suites | `Apache-2.0` |
+| **[💳 FinEdge](https://github.com/yoursamitgupta/finedge)** | Offline financial SMS/receipt parser with sub-1ms PII masking | `Apache-2.0` |
+| **[📋 PromptSpec](https://github.com/yoursamitgupta/promptspec)** | Declarative JSON prompt contract & regression runner for Node CI | `MIT` |
+| **[🚦 FlakeGate](https://github.com/yoursamitgupta/flake-gate)** | JUnit XML + git diff signal-fusion classifier for CI flake triage | `MIT` |
+| **[🛡️ ToolGuard](https://github.com/yoursamitgupta/toolguard)** | Static analysis linter for MCP & function-calling schemas | `MIT` |
+| **[🗺️ GitStory](https://github.com/yoursamitgupta/gitstory)** | Converts staged git diffs into architectural PR summaries & Mermaid diagrams | `MIT` |
+| **[📊 TokenMeter](https://github.com/yoursamitgupta/tokenmeter)** | Local multi-provider LLM token & cost tracking CLI | `MIT` |
+| **[🔥 PromptForge](https://github.com/yoursamitgupta/promptforge)** | Local-first Chrome MV3 extension for structured prompt templates | `MIT` |
 
 ---
 
@@ -63,8 +57,8 @@ I am an engineer focused on eliminating friction in the modern software lifecycl
 
 ---
 
-### 🤝 Let's Connect & Collaborate
+### 🤝 Let's Connect
 
-- 💼 **GitHub:** [@yoursamitgupta](https://github.com/yoursamitgupta)
+- 🌐 **Portfolio:** [yoursamitgupta.github.io](https://yoursamitgupta.github.io/)
+- 💼 **LinkedIn:** [linkedin.com/in/amitgupta29](https://www.linkedin.com/in/amitgupta29)
 - 📬 **Email:** [32707843+yoursamitgupta@users.noreply.github.com](mailto:32707843+yoursamitgupta@users.noreply.github.com)
-- 🌐 Open to collaborating on open-source AI tooling, productivity extensions, and developer platforms.
