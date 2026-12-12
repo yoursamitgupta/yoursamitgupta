@@ -6,7 +6,7 @@
 
   [![GitHub followers](https://img.shields.io/github/followers/yoursamitgupta?label=Follow&style=social)](https://github.com/yoursamitgupta)
   [![Portfolio](https://img.shields.io/badge/Portfolio-yoursamitgupta.github.io-6366f1?style=flat)](https://yoursamitgupta.github.io/)
-  [![Repositories](https://img.shields.io/badge/Open%20Source%20Repos-13%2B-blue?style=flat&logo=github)](https://github.com/yoursamitgupta?tab=repositories)
+  [![Repositories](https://img.shields.io/badge/Open%20Source%20Repos-14%2B-blue?style=flat&logo=github)](https://github.com/yoursamitgupta?tab=repositories)
   [![License](https://img.shields.io/badge/License-Apache--2.0%20%2F%20MIT-brightgreen)](https://github.com/yoursamitgupta)
 
 </div>
@@ -38,6 +38,7 @@ I am a Principal Quality & AI Systems Architect with **12+ years of experience**
 | Project | Focus | License |
 | :--- | :--- | :--- |
 | **[⚡ ContextSlim](https://github.com/yoursamitgupta/context-slim)** | Zero-dep JS/Python AST context minifier preserving types & docstrings | `Apache-2.0` |
+| **[🔄 infra-shift](https://github.com/yoursamitgupta/infra-shift)** | Audit, translate & verify Docker→Podman, Terraform→OpenTofu & Redis→Valkey migrations | `Apache-2.0` |
 | **[🩺 DomHeal](https://github.com/yoursamitgupta/domheal)** | Local structural DOM selector recovery for Playwright E2E suites | `Apache-2.0` |
 | **[💳 FinEdge](https://github.com/yoursamitgupta/finedge)** | Offline financial SMS/receipt parser with sub-1ms PII masking | `Apache-2.0` |
 | **[📋 PromptSpec](https://github.com/yoursamitgupta/promptspec)** | Declarative JSON prompt contract & regression runner for Node CI | `MIT` |
