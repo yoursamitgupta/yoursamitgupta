@@ -37,6 +37,7 @@ I am a Principal Quality & AI Systems Architect with **12+ years of experience**
 
 | Project | Description | License & Links |
 | :--- | :--- | :--- |
+| **[🏭 LocalFoundry (`localfoundry`)](https://github.com/yoursamitgupta/localfoundry)** | Private, mobile-controlled local AI cluster for Intel NUCs & Macs — hardware auto-tuner (+82% prefill speedup), Ubuntu NUC bootstrapper, OpenAI SSE mesh gateway, and 5-tab Mobile PWA (Fleet, Chat, Code Explorer + live `git diff`, Pipelines, 1-Tap Publish). | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/localfoundry?style=social)](https://github.com/yoursamitgupta/localfoundry) <br/> `MIT` • `Zero-Egress` • `Mobile PWA` |
 | **[🔐 MCPShield (`mcp-shield`)](https://github.com/yoursamitgupta/mcp-shield)** | Local stdio/SSE JSON-RPC proxy intercepting MCP tool calls in `<50ms` with YAML/JSON rules, PII redaction, and JSONL audit logs. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/mcp-shield?style=social)](https://github.com/yoursamitgupta/mcp-shield) <br/> `Apache-2.0` • `Zero-Egress` |
 | **[🔒 PIIAirlock (`pii-airlock`)](https://github.com/yoursamitgupta/pii-airlock)** | Reversible DPDP / GDPR token vault reverse proxy (`<1ms` overhead) masking PAN, Aadhaar, UPI, cards & secrets before upstream LLM calls and re-hydrating JSON/SSE responses. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/pii-airlock?style=social)](https://github.com/yoursamitgupta/pii-airlock) <br/> `Apache-2.0` • `Zero-Egress` |
 | **[⏪ AgentReplay (`agent-replay`)](https://github.com/yoursamitgupta/agent-replay)** | Deterministic flight recorder & time-travel debugger for AI agents using portable `.cassette.sqlite` files for `<1ms` offline replay and CI diffing. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/agent-replay?style=social)](https://github.com/yoursamitgupta/agent-replay) <br/> `Apache-2.0` • `PyPI Ready` |
@@ -50,7 +51,7 @@ I am a Principal Quality & AI Systems Architect with **12+ years of experience**
 | :--- | :--- | :--- |
 | **[✂️ ContextSlimmer (`context-slimmer`)](https://github.com/yoursamitgupta/context-slimmer)** | AST-aware repo & prompt token compressor CLI + `stdio` MCP server (~80% token savings) | `MIT` |
 | **[🌱 SyntheticSeed (`synthetic-seed`)](https://github.com/yoursamitgupta/synthetic-seed)** | Schema-driven deterministic relational test data & adversarial/Indic edge-case generator + Pytest plugin | `MIT` |
-| **[⚡ ContextSlim](https://github.com/yoursamitgupta/context-slim)** | Zero-dep JS/Python AST context minifier preserving types & docstrings | `Apache-2.0` |
+| **[⚡ ContextSlim](https://github.com/yoursamitgupta/context-slim)** | Zero-dep JS/TS/Python/Rust AST context minifier preserving types & docstrings (~80% token savings) | `Apache-2.0` |
 | **[🔄 InfraShift](https://github.com/yoursamitgupta/infra-shift)** | Audit, translate & verify Docker→Podman, Terraform→OpenTofu & Redis→Valkey migrations | `Apache-2.0` |
 | **[💳 FinEdge](https://github.com/yoursamitgupta/finedge)** | Offline financial SMS/receipt parser with sub-1ms PII masking | `Apache-2.0` |
 | **[📋 PromptSpec](https://github.com/yoursamitgupta/promptspec)** | Declarative JSON prompt contract & regression runner for Node CI | `MIT` |
