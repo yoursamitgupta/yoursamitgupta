@@ -6,7 +6,7 @@
 
   [![GitHub followers](https://img.shields.io/github/followers/yoursamitgupta?label=Follow&style=social)](https://github.com/yoursamitgupta)
   [![Portfolio](https://img.shields.io/badge/Portfolio-yoursamitgupta.github.io-6366f1?style=flat)](https://yoursamitgupta.github.io/)
-  [![Repositories](https://img.shields.io/badge/Open%20Source%20Repos-16%2B-blue?style=flat&logo=github)](https://github.com/yoursamitgupta?tab=repositories)
+  [![Repositories](https://img.shields.io/badge/Open%20Source%20Repos-20%2B-blue?style=flat&logo=github)](https://github.com/yoursamitgupta?tab=repositories)
   [![License](https://img.shields.io/badge/License-Apache--2.0%20%2F%20MIT-brightgreen)](https://github.com/yoursamitgupta)
 
 </div>
@@ -28,19 +28,23 @@ I am a Principal Quality & AI Systems Architect with **12+ years of experience**
 
 | Project | Description | License & Links |
 | :--- | :--- | :--- |
-| **[🔐 MCPShield (`mcp-guard`)](https://github.com/yoursamitgupta/mcp-shield)** | Local stdio/SSE JSON-RPC proxy intercepting MCP tool calls in `<50ms` with YAML/JSON rules, PII redaction, and JSONL audit logs. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/mcp-shield?style=social)](https://github.com/yoursamitgupta/mcp-shield) <br/> `Apache-2.0` • `Zero-Egress` |
-| **[🤖 robotframework-aiguard](https://github.com/yoursamitgupta/robotframework-aiguard)** | Robot Framework keyword library for deterministic JSON schema contracts, PII redaction, policy checks, and semantic equivalence with local Ollama fallback. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/robotframework-aiguard?style=social)](https://github.com/yoursamitgupta/robotframework-aiguard) <br/> `Apache-2.0` • `PyPI Ready` |
-| **[⚖️ ai-eval-gate](https://github.com/yoursamitgupta/ai-eval-gate)** | Standalone GitHub Action (`action.yml`) & Python CLI running golden-dataset regression checks (schema, policy, p95 latency) on Pull Requests. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/ai-eval-gate?style=social)](https://github.com/yoursamitgupta/ai-eval-gate) <br/> `MIT` • `GitHub Action` |
-| **[🧭 llm-smart-route](https://github.com/yoursamitgupta/llm-smart-route)** | OpenAI-compatible HTTP proxy (FastAPI + SQLite + Docker) with semantic/exact caching and complexity routing between local Ollama and frontier APIs. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/llm-smart-route?style=social)](https://github.com/yoursamitgupta/llm-smart-route) <br/> `Apache-2.0` • `Docker` |
+| **[🔐 MCPShield (`mcp-shield`)](https://github.com/yoursamitgupta/mcp-shield)** | Local stdio/SSE JSON-RPC proxy intercepting MCP tool calls in `<50ms` with YAML/JSON rules, PII redaction, and JSONL audit logs. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/mcp-shield?style=social)](https://github.com/yoursamitgupta/mcp-shield) <br/> `Apache-2.0` • `Zero-Egress` |
+| **[🔒 PIIAirlock (`pii-airlock`)](https://github.com/yoursamitgupta/pii-airlock)** | Reversible DPDP / GDPR token vault reverse proxy (`<1ms` overhead) masking PAN, Aadhaar, UPI, cards & secrets before upstream LLM calls and re-hydrating JSON/SSE responses. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/pii-airlock?style=social)](https://github.com/yoursamitgupta/pii-airlock) <br/> `Apache-2.0` • `Zero-Egress` |
+| **[⏪ AgentReplay (`agent-replay`)](https://github.com/yoursamitgupta/agent-replay)** | Deterministic flight recorder & time-travel debugger for AI agents using portable `.cassette.sqlite` files for `<1ms` offline replay and CI diffing. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/agent-replay?style=social)](https://github.com/yoursamitgupta/agent-replay) <br/> `Apache-2.0` • `PyPI Ready` |
+| **[🤖 RobotFramework AIGuard (`robotframework-aiguard`)](https://github.com/yoursamitgupta/robotframework-aiguard)** | Robot Framework keyword library for deterministic JSON schema contracts, PII redaction, policy checks, and semantic equivalence with local Ollama fallback. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/robotframework-aiguard?style=social)](https://github.com/yoursamitgupta/robotframework-aiguard) <br/> `Apache-2.0` • `PyPI Ready` |
+| **[⚖️ AIEvalGate (`ai-eval-gate`)](https://github.com/yoursamitgupta/ai-eval-gate)** | Standalone GitHub Action (`action.yml`) & Python CLI running golden-dataset regression checks (schema, policy, p95 latency) on Pull Requests. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/ai-eval-gate?style=social)](https://github.com/yoursamitgupta/ai-eval-gate) <br/> `MIT` • `GitHub Action` |
+| **[🧭 LLMSmartRoute (`llm-smart-route`)](https://github.com/yoursamitgupta/llm-smart-route)** | OpenAI-compatible HTTP proxy (FastAPI + SQLite + Docker) with semantic/exact caching and complexity routing between local Ollama and frontier APIs. | [![GitHub stars](https://img.shields.io/github/stars/yoursamitgupta/llm-smart-route?style=social)](https://github.com/yoursamitgupta/llm-smart-route) <br/> `Apache-2.0` • `Docker` |
 
 ### 🧰 Additional Open-Source Utilities
 
 | Project | Focus | License |
 | :--- | :--- | :--- |
+| **[✂️ ContextSlimmer (`context-slimmer`)](https://github.com/yoursamitgupta/context-slimmer)** | AST-aware repo & prompt token compressor CLI + `stdio` MCP server (~80% token savings) | `MIT` |
+| **[🌱 SyntheticSeed (`synthetic-seed`)](https://github.com/yoursamitgupta/synthetic-seed)** | Schema-driven deterministic relational test data & adversarial/Indic edge-case generator + Pytest plugin | `MIT` |
 | **[⚡ ContextSlim](https://github.com/yoursamitgupta/context-slim)** | Zero-dep JS/Python AST context minifier preserving types & docstrings | `Apache-2.0` |
-| **[🩹 playwright-heal-fast](https://github.com/yoursamitgupta/playwright-heal-fast)** | Drop-in Playwright fixture healing broken locators in `<15ms` (0 network) with optional Ollama fallback | `Apache-2.0` |
-| **[🪶 playwright-mcp-slim](https://github.com/yoursamitgupta/playwright-mcp-slim)** | Drop-in Playwright MCP proxy pruning snapshot bloat (~66–96%) & blocking SSRF/private networks | `Apache-2.0` |
-| **[🔄 infra-shift](https://github.com/yoursamitgupta/infra-shift)** | Audit, translate & verify Docker→Podman, Terraform→OpenTofu & Redis→Valkey migrations | `Apache-2.0` |
+| **[🩹 PlaywrightHealFast](https://github.com/yoursamitgupta/playwright-heal-fast)** | Drop-in Playwright fixture healing broken locators in `<15ms` (0 network) with optional Ollama fallback | `Apache-2.0` |
+| **[🪶 PlaywrightMCPSlim](https://github.com/yoursamitgupta/playwright-mcp-slim)** | Drop-in Playwright MCP proxy pruning snapshot bloat (~66–96%) & blocking SSRF/private networks | `Apache-2.0` |
+| **[🔄 InfraShift](https://github.com/yoursamitgupta/infra-shift)** | Audit, translate & verify Docker→Podman, Terraform→OpenTofu & Redis→Valkey migrations | `Apache-2.0` |
 | **[🩺 DomHeal](https://github.com/yoursamitgupta/domheal)** | Local structural DOM selector recovery for Playwright E2E suites | `Apache-2.0` |
 | **[💳 FinEdge](https://github.com/yoursamitgupta/finedge)** | Offline financial SMS/receipt parser with sub-1ms PII masking | `Apache-2.0` |
 | **[📋 PromptSpec](https://github.com/yoursamitgupta/promptspec)** | Declarative JSON prompt contract & regression runner for Node CI | `MIT` |
