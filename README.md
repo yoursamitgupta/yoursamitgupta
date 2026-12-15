@@ -16,7 +16,7 @@
 
 ### 👨‍💻 About Me
 
-I am a Principal Quality & AI Systems Architect with **12+ years of experience** across startups, midsize firms, and global enterprises (**o9 Solutions, Lifesight, JFrog, Zapr Media Labs, Rakuten India, Appistoki**). I have led **10–25+ engineer quality organizations**, shipped 0-to-1 consumer products (*Dekho*, *Jeeto Rewards*), and build open-source developer tools focused on deterministic AI guardrails, automated evals, and CI/CD reliability.
+I am a **seasoned Principal Quality & AI Systems Architect** who has built, scaled, and hardened mission-critical platforms across high-growth startups, midsize product companies, and global enterprises—spanning **Enterprise AI & Supply Chain Planning, DevOps & Artifact Release Infrastructure, AdTech/MarTech & Customer Intelligence, High-Scale E-Commerce & Consumer Media, FinTech, and Local-First AI Tooling**. I have led **10–25+ engineer quality organizations**, shipped 0-to-1 consumer products (*Dekho*, *Jeeto Rewards*), and build open-source developer tools focused on deterministic AI guardrails, automated evals, and CI/CD reliability.
 
 - 🔭 **Current Focus:** Deterministic AI guardrails, MCP security, Robot Framework / CI eval gates, and local-first LLM routing.
 - 💡 **Philosophy:** Deterministic rules before generative calls; 100% local-first, zero hidden telemetry.
